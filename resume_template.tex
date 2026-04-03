@@ -1,0 +1,146 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.75in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=blue,
+  linkcolor=blue
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.35em}
+\setlist[itemize]{leftmargin=*, noitemsep, topsep=2pt}
+
+\titleformat{\section}
+  {\large\bfseries}
+  {}{0pt}{}
+  [\vspace{-0.5em}\titlerule]
+
+\newcommand{\resumeItem}[1]{\item #1}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{2pt}
+  \noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} p{0.72\textwidth} p{0.25\textwidth}}
+    \textbf{#1} & \textbf{#2} \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}
+  \vspace{-4pt}
+}
+
+\newcommand{\resumeProject}[3]{
+  \vspace{2pt}
+  \noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} p{0.72\textwidth} p{0.25\textwidth}}
+    \textbf{#1} & \textit{#2} \\
+  \end{tabular*}
+  \vspace{-2pt}
+  \begin{itemize}
+    #3
+  \end{itemize}
+}
+
+\newcommand{\resumeSection}[1]{
+  \section*{#1}
+}
+
+\begin{document}
+
+%======================
+% Header
+%======================
+\begin{center}
+    {\LARGE \textbf{Your Name}}\\[4pt]
+    \href{mailto:you@example.com}{you@example.com} \,|\, (123) 456-7890 \,|\, 
+    \href{https://linkedin.com/in/yourprofile}{linkedin.com/in/yourprofile} \,|\, 
+    \href{https://github.com/yourhandle}{github.com/yourhandle}
+\end{center}
+
+%======================
+% Summary
+%======================
+\resumeSection{Summary}
+Results-driven professional with experience in \textbf{your field}. Skilled in \textbf{skill 1}, \textbf{skill 2}, and \textbf{skill 3}. Focused on delivering high-quality outcomes and improving processes.
+
+%======================
+% Skills
+%======================
+\resumeSection{Skills}
+\begin{itemize}
+    \resumeItem{\textbf{Technical:} Language 1, Language 2, Tool 1, Tool 2}
+    \resumeItem{\textbf{Professional:} Communication, Leadership, Problem Solving, Collaboration}
+    \resumeItem{\textbf{Other:} Domain knowledge, certifications, frameworks}
+\end{itemize}
+
+%======================
+% Experience
+%======================
+\resumeSection{Experience}
+
+\resumeSubheading
+  {Company Name}{City, ST}
+  {Job Title}{Month Year -- Present}
+\begin{itemize}
+    \resumeItem{Led or contributed to a major initiative with measurable impact.}
+    \resumeItem{Improved a process, system, or workflow to increase efficiency.}
+    \resumeItem{Collaborated with cross-functional teams to deliver results.}
+\end{itemize}
+
+\resumeSubheading
+  {Previous Company}{City, ST}
+  {Previous Job Title}{Month Year -- Month Year}
+\begin{itemize}
+    \resumeItem{Built, maintained, or optimized key deliverables.}
+    \resumeItem{Analyzed data, identified issues, and implemented solutions.}
+    \resumeItem{Supported team objectives and project milestones.}
+\end{itemize}
+
+%======================
+% Projects
+%======================
+\resumeSection{Projects}
+
+\resumeSubheading
+  {Project Name}{\href{https://example.com}{Link}}
+  {Short description of the project}{Technologies used}
+\begin{itemize}
+    \resumeItem{Describe the problem solved and your contribution.}
+    \resumeItem{Highlight outcomes, performance, or user impact.}
+\end{itemize}
+
+%======================
+% Education
+%======================
+\resumeSection{Education}
+
+\resumeSubheading
+  {University Name}{City, ST}
+  {Degree, Major}{Graduation Year}
+\begin{itemize}
+    \resumeItem{Relevant coursework, honors, GPA, or academic achievements.}
+\end{itemize}
+
+%======================
+% Certifications
+%======================
+\resumeSection{Certifications}
+\begin{itemize}
+    \resumeItem{Certification Name, Issuing Organization, Year}
+    \resumeItem{Certification Name, Issuing Organization, Year}
+\end{itemize}
+
+\end{document}
